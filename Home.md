@@ -5,4 +5,10 @@
 
 
 
+Weather is different all over the world. When we talk about what the weather is like we are talking about the climate.
+* Some countries have a hot climate.
+* Some have a cold climate.
+* Some have a mainly cool, or mainly warm climate.
+
+
 KSA Weather program : is free weather program for Kingdom of Saudi Arabia.
