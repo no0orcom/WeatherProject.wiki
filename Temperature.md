@@ -6,4 +6,4 @@ A temperature is an objective comparative measure of hot or cold. It is measured
 
 
 
-Temperature is a part of KSA Weather Program.
+Temperature is a part of KSA Weather Program.You can find the temperature for 5 cities such as Riyad , Al Jouf , Madinah ,Najran and Al Sharqiyah.
