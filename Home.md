@@ -11,4 +11,3 @@ Weather is different all over the world. When we talk about what the weather is 
 * Some have a mainly cool, or mainly warm climate.
 
 
-KSA Weather program : is free weather program for Kingdom of Saudi Arabia.
